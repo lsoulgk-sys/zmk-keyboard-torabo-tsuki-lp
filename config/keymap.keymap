@@ -11,7 +11,7 @@
         bt_clear {
             bindings = <&bt BT_CLR>;
             key-positions = <28 29>;
-            layers = <4>;
+            layers = <5>;
         };
     };
 
@@ -24,7 +24,7 @@
 &kp ESC    &kp Q    &kp W     &kp E                     &kp R               &kp T                                                     &kp Y        &kp U   &kp I      &kp O     &kp P            &kp BSPC
 &kp TAB    &kp A    &kp S     &kp D                     &kp F               &kp G        &mkp LCLK              &mkp RCLK             &kp H        &kp J   &kp K      &kp L     &lt 1 SEMICOLON  &kp SLASH
 &kp LSHFT  &kp Z    &kp X     &kp C                     &kp V               &kp B        &kp SPACE              &kp RET               &kp N        &kp M   &kp COMMA  &kp DOT   &kp UP           &kp RSHFT
-&kp LCTRL  &kp ESC  &kp LGUI  &mt LALT INTERNATIONAL_4  &lt 4 INT_MUHENKAN  &lt 4 SPACE  &mt LEFT_SHIFT DELETE  &mt RSHIFT BACKSPACE  &lt 5 ENTER  &none   &none      &kp LEFT  &kp DOWN         &kp RIGHT_ARROW
+&kp LCTRL  &kp ESC  &kp LGUI  &mt LALT INTERNATIONAL_4  &lt 5 INT_MUHENKAN  &lt 5 SPACE  &mt LEFT_SHIFT DELETE  &mt RSHIFT BACKSPACE  &lt 6 ENTER  &none   &none      &kp LEFT  &kp DOWN         &kp RIGHT_ARROW
             >;
         };
 
@@ -50,11 +50,21 @@
 
         layer_3 {
             bindings = <
-&trans  &trans  &trans    &trans        &trans     &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans    &kp UP_ARROW  &trans     &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &kp LEFT  &kp DOWN      &kp RIGHT  &mkp MB1  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans    &trans        &trans     &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans    &trans        &trans     &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans    &trans        &trans     &trans                    &kp KP_PLUS      &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &trans  &trans
+&trans  &trans  &trans    &kp UP_ARROW  &trans     &trans                    &kp KP_MINUS     &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_N6        &trans  &trans
+&trans  &trans  &kp LEFT  &kp DOWN      &kp RIGHT  &mkp MB1  &trans  &trans  &kp KP_ASTERISK  &kp KP_NUMBER_1  &kp KP_N2        &kp KP_NUMBER_3  &trans  &trans
+&trans  &trans  &trans    &trans        &trans     &trans    &trans  &trans  &kp KP_SLASH     &kp KP_NUMBER_0  &kp KP_DOT       &kp KP_ENTER     &trans  &trans
+&trans  &trans  &trans    &trans        &trans     &trans    &trans  &trans  &trans           &trans           &trans           &trans           &trans  &trans
+            >;
+        };
+
+        tenkey {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none   &none   &trans  &trans  &trans
             >;
         };
 
