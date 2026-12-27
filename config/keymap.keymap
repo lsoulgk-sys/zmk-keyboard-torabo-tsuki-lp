@@ -28,13 +28,13 @@
             >;
         };
 
-        layer_1 {
+        kigou {
             bindings = <
-&trans  &trans  &trans  &trans     &trans     &trans                  &trans  &trans     &trans     &trans  &trans  &trans
-&trans  &trans  &trans  &trans     &trans     &trans                  &trans  &trans     &trans     &trans  &trans  &trans
-&trans  &trans  &trans  &mkp RCLK  &mkp LCLK  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp RCLK  &trans  &trans  &trans
-&trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans
-&trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans
+&trans  &trans           &trans             &trans         &trans            &trans                       &trans  &trans  &trans  &trans  &trans     &trans
+&trans  &kp EXCLAMATION  &kp DOUBLE_QUOTES  &kp HASH       &kp DOLLAR        &kp PERCENT                  &trans  &trans  &trans  &trans  &kp MINUS  &trans
+&trans  &trans           &trans             &none          &none             &kp SEMI     &trans  &trans  &trans  &none   &none   &trans  &trans     &kp RIGHT_BRACE
+&trans  &trans           &trans             &kp LESS_THAN  &kp GREATER_THAN  &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans
+&trans  &trans           &trans             &trans         &trans            &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans
             >;
         };
 
