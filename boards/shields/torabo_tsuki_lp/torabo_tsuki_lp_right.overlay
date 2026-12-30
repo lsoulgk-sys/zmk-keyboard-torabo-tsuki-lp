@@ -3,6 +3,7 @@
 #include "torabo_tsuki_lp.dtsi"
 #include <input/processors.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
+
 &pointing_listener {
     input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>
                         <&zip_x_scaler 3 5>
@@ -27,7 +28,9 @@
         35 // L
         47 // M
         48 // ,
-                
+    >;
+};
+
 &size_s_transform {
     col-offset = <7>;
 };
