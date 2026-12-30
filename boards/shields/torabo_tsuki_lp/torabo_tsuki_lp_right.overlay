@@ -4,31 +4,25 @@
 #include <input/processors.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 
+/ {
+    zip_temp_layer_mouse: zip_temp_layer_mouse {
+        compatible = "zmk,input-processor-temp-layer";
+        #input-processor-cells = <2>;
+        excluded-positions = <12 19 20 24 33 34 35 47 48>;
+    };
+};
+
 &pointing_listener {
     input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>
                         <&zip_x_scaler 3 5>
                         <&zip_y_scaler 9 10>
-                        <&zip_temp_layer 5 30000>;
+                        <&zip_temp_layer_mouse 5 30000>;
     scroll {
         layers = <6>;
         input-processors = <&zip_xy_to_scroll_mapper>
                             <&zip_scroll_transform (INPUT_TRANSFORM_X_INVERT)>
                             <&zip_scroll_scaler 1 128>;
     };
-};
-
-&zip_temp_layer {
-    excluded-positions = <
-        12 // ESC
-        19 // U
-        20 // I
-        24 // TAB
-        33 // J
-        34 // K
-        35 // L
-        47 // M
-        48 // ,
-    >;
 };
 
 &size_s_transform {
