@@ -1,6 +1,7 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
 
 / {
@@ -10,6 +11,7 @@
         bt_clear {
             bindings = <&bt BT_CLR>;
             key-positions = <28 29>;
+            layers = <7>;
         };
     };
 
@@ -18,11 +20,11 @@
 
         layer_0 {
             bindings = <
-&kp F1     &kp F2        &kp F3        &kp F4                    &kp F5              &kp F6                                      &kp F7       &kp F8  &kp F9     &kp F10    &kp F11    &kp F12
-&kp ESC    &kp Q         &kp W         &kp E                     &kp R               &kp T                                       &kp Y        &kp U   &kp I      &lt 6 O    &kp P      &kp HOME
-&kp TAB    &kp A         &kp S         &kp D                     &kp F               &kp G        &kp LC(C)     &kp HOME         &kp H        &kp J   &lt 6 K    &lt 5 L    &lt 6 P    &kp MINUS
-&kp LSHFT  &kp Z         &kp X         &kp C                     &kp V               &kp B        &kp LC(V)     &kp END          &kp N        &kp M   &kp COMMA  &lt 6 DOT  &kp SLASH  &kp UP_ARROW
-&kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &mt LALT INTERNATIONAL_4  &lt 1 INT_MUHENKAN  &lt 4 SPACE  &lt 3 DELETE  &lt 4 BACKSPACE  &lt 2 ENTER  &none   &none      &kp LEFT   &kp DOWN   &kp RIGHT_ARROW
+&kp F1     &kp F2        &kp F3        &kp F4                    &kp F5              &kp F6                                      &kp F7       &kp F8  &kp F9     &kp F10    &kp F11   &kp F12
+&kp ESC    &kp Q         &kp W         &kp E                     &kp R               &kp T                                       &kp Y        &kp U   &kp I      &lt 6 O    &kp P     &kp HOME
+&kp TAB    &kp A         &kp S         &kp D                     &kp F               &kp G        &kp LC(C)     &kp HOME         &kp H        &kp J   &lt 6 K    &lt 5 L    &lt 6 P   &kp MINUS
+&kp LSHFT  &kp Z         &kp X         &kp C                     &kp V               &kp B        &kp LC(V)     &kp END          &kp N        &kp M   &kp COMMA  &lt 6 DOT  &kp UP    &kp SLASH
+&kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &mt LALT INTERNATIONAL_4  &lt 1 INT_MUHENKAN  &lt 4 SPACE  &lt 3 DELETE  &lt 4 BACKSPACE  &lt 2 ENTER  &none   &none      &kp LEFT   &kp DOWN  &kp RIGHT_ARROW
             >;
         };
 
@@ -70,7 +72,7 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans    &trans    &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans  &kp F5    &mkp MB3  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MB1  &mkp MB2  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp F5  &mkp MB1  &mkp MB2  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MB4  &mkp MB5  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans  &trans
             >;
@@ -78,31 +80,31 @@
 
         scroll {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans    &trans    &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &kp F5    &mkp MB3  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MB1  &mkp MB2  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MB4  &mkp MB5  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
-        gaming {
+        layer_2 {
             bindings = <
-&kp F5     &kp N1    &kp N2    &kp N3  &kp N4     &kp N5                                &kp N6     &kp N7  &kp N8     &kp N9    &kp N0        &kp HOME
-&kp ESC    &kp Q     &kp W     &kp E   &kp R      &kp T                                 &kp Y      &kp U   &kp I      &kp O     &kp P         &kp END
-&kp TAB    &kp A     &kp S     &kp D   &kp F      &kp G      &kp H       &kp APOS       &kp H      &kp J   &kp K      &kp L     &kp SEMI      &kp PAGE_UP
-&kp LSHFT  &kp Z     &kp X     &kp C   &kp V      &kp B      &kp N       &kp FSLH       &kp N      &kp M   &kp COMMA  &kp DOT   &kp UP_ARROW  &kp PAGE_DOWN
-&kp LCTRL  &kp LGUI  &kp LALT  &mo 8   &kp ENTER  &kp SPACE  &kp DELETE  &kp BACKSPACE  &kp ENTER  &trans  &trans     &kp LEFT  &kp DOWN      &kp RIGHT
+&trans  &trans            &trans            &trans      &trans      &trans                      &trans          &trans         &trans            &trans             &trans         &trans
+&trans  &kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)                  &kp LS(N6)      &kp LS(N7)     &kp LS(N8)        &kp LS(N9)         &kp LS(N0)     &trans
+&trans  &kp N1            &kp N2            &kp N3      &kp N4      &kp N5      &trans  &trans  &kp LEFT_BRACE  &kp MINUS      &kp EQUAL         &kp RIGHT_BRACE    &kp COLON      &trans
+&trans  &kp N6            &kp N7            &kp N8      &kp N9      &kp N0      &trans  &trans  &kp LS(MINUS)   &kp LS(EQUAL)  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BACKSLASH  &trans
+&trans  &trans            &trans            &trans      &trans      &trans      &trans  &trans  &kp TAB         &kp DEL        &trans            &trans             &trans         &trans
             >;
         };
 
-        layer_8 {
+        layer_5 {
             bindings = <
-&trans  &trans   &trans   &trans   &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&kp F1  &kp F2   &kp F3   &kp F4   &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&kp F5  &kp F6   &kp F7   &kp F8   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&kp F9  &kp F10  &kp F11  &kp F12  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans   &trans   &trans   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans   &trans   &trans        &trans        &trans                      &trans            &trans     &trans         &trans     &trans      &trans
+&trans  &kp F1   &kp F2   &kp F3        &kp F4        &kp F5                      &kp HOME          &kp PG_UP  &kp PAGE_DOWN  &kp END    &kp ESCAPE  &trans
+&trans  &kp F6   &kp F7   &kp F8        &kp F9        &kp F10     &trans  &trans  &kp LEFT          &kp DOWN   &kp UP_ARROW   &kp RIGHT  &kp TAB     &trans
+&trans  &kp F11  &kp F12  &out OUT_USB  &out OUT_BLE  &bt BT_NXT  &trans  &trans  &kp SINGLE_QUOTE  &kp DQT    &kp GRAVE      &kp TILDE  &kp PIPE    &trans
+&trans  &trans   &trans   &trans        &kp DELETE    &kp TAB     &trans  &trans  &trans            &trans     &trans         &trans     &trans      &trans
             >;
         };
     };
