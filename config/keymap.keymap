@@ -32,11 +32,11 @@
 
         kigou {
             bindings = <
-&trans    &trans            &trans        &trans     &trans     &trans                                             &trans          &trans            &trans              &trans             &trans &trans
-&trans    &kp EXCLAMATION   &kp JP_DQUOTE &kp HASH   &kp DOLLAR &kp PERCENT                                        &kp JP_CARET    &kp JP_AMPERSAND  &kp JP_ASTERISK     &kp JP_LPAREN      &kp JP_RPAREN &trans
-&trans    &kp N1            &kp N2        &kp N3     &kp N4     &kp N5         &kp JP_LBRACE     &kp MINUS         &kp JP_EQUAL    &kp JP_RBRACE     &kp JP_COLON                           &trans
-&trans    &kp N6            &kp N7        &kp N8     &kp N9     &kp N0         &trans &trans     &kp JP_UNDERSCORE &kp JP_PLUS     &kp JP_LBRACKET   &kp JP_RBRACKET     &kp JP_BACKSLASH   &trans
-&trans    &trans            &trans        &trans     &trans     &trans         &trans &trans     &kp TAB           &kp DEL         &trans            &trans              &trans             &trans
+&trans  &trans          &trans             &trans          &trans               &trans                      &trans                &trans              &trans                  &trans                    &trans        &trans
+&trans  &kp EXCLAMATION &kp DOUBLE_QUOTES  &kp POUND       &kp DOLLAR           &kp PERCENT                 &kp JP_DOUBLE_QUOTES  &kp JP_SINGLE_QUOTE &kp JP_LEFT_PARENTHESIS &kp JP_RIGHT_PARENTHESIS  &kp MINUS     &kp JP_YEN
+&trans  &kp JP_PIPE     &kp JP_PLUS        &kp JP_ASTERISK &kp JP_COLON         &kp SEMI     &trans  &trans &kp JP_AT             &kp JP_UNDERSCORE   &kp JP_LEFT_BRACKET     &kp JP_LEFT_BRACE         &kp JP_TILDE  &kp LS(RBRC)
+&trans  &trans          &kp JP_AMPERSAND   &kp LS(LT)      &kp LS(GREATER_THAN) &trans       &trans  &trans &kp JP_YEN            &kp JP_EQUAL        &kp JP_RIGHT_BRACKET    &kp JP_RIGHT_BRACE        &kp JP_GRAVE  &none
+&trans  &trans          &trans             &trans          &trans               &trans       &trans  &trans &trans                &trans              &trans                  &trans                    &trans        &trans
             >;
         };
 
